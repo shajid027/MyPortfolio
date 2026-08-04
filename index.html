@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shajid Hasan Shihab — CS &amp; IT Student | Networking &amp; Cybersecurity | Robotics &amp; IoT</title>
+<meta name="description" content="Portfolio of Shajid Hasan Shihab — Computer Science & IT student specializing in networking, cybersecurity, robotics, and IoT.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== BACKGROUND LAYERS ===================== -->
+<div class="bg-grid" aria-hidden="true"></div>
+<canvas id="netCanvas" aria-hidden="true"></canvas>
+
+<!-- ===================== NAVIGATION ===================== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>Shihab<span class="logo-bracket">/&gt;</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active-link" data-section="home"><span class="nav-index">01</span>Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about"><span class="nav-index">02</span>About</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills"><span class="nav-index">03</span>Skills</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects"><span class="nav-index">04</span>Projects</a></li>
+      <li><a href="#experience" class="nav-link" data-section="experience"><span class="nav-index">05</span>Experience</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact"><span class="nav-index">06</span>Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="#contact" class="btn btn-small btn-outline nav-cta">Let's Talk</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero" id="home">
+  <div class="hero-container">
+    <div class="hero-text">
+      <p class="eyebrow"><span class="eyebrow-dot"></span>// available for opportunities</p>
+      <h1 class="hero-title">
+        Hi, I'm <span class="text-gradient">Shajid Hasan Shihab</span>
+      </h1>
+      <h2 class="hero-role">
+        <span id="typedRole">Cybersecurity Enthusiast</span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-desc">
+        A Computer Science &amp; IT student at Shanto-Mariam University of Creative Technology,
+        building at the intersection of <strong>networks</strong>, <strong>security</strong>, and
+        <strong>autonomous machines</strong>. I break systems to understand them, then build
+        better ones — from hardened network topologies to ESP32-powered robots that see and think.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fa-solid fa-diagram-project"></i> View My Projects
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fa-regular fa-paper-plane"></i> Contact Me
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-terminal">
+      <div class="terminal-window">
+        <div class="terminal-bar">
+          <div class="terminal-dots"><span></span><span></span><span></span></div>
+          <span class="terminal-title">shihab@smuct:~</span>
+        </div>
+        <div class="terminal-body" id="terminalBody">
+          <p><span class="prompt">shihab@smuct</span><span class="path">:~$</span> whoami</p>
+          <p class="out">shajid_hasan_shihab</p>
+          <p><span class="prompt">shihab@smuct</span><span class="path">:~$</span> cat role.txt</p>
+          <p class="out">CS &amp; IT Student · Networking &amp; Cybersecurity · Robotics &amp; IoT</p>
+          <p><span class="prompt">shihab@smuct</span><span class="path">:~$</span> nmap -sV focus.dev</p>
+          <p class="out out-dim">Scanning 6 open interests on focus.dev ...</p>
+          <p class="out">21/tcp   open  networking&nbsp;&nbsp;CCNA / Cisco</p>
+          <p class="out">22/tcp   open  security&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ethical Hacking</p>
+          <p class="out">443/tcp  open  robotics&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ESP32 / IoT</p>
+          <p class="out">8080/tcp open  vision&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;OpenCV / ML</p>
+          <p><span class="prompt">shihab@smuct</span><span class="path">:~$</span> <span class="blink-cursor">▌</span></p>
+        </div>
+      </div>
+      <div class="terminal-glow" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-indicator" aria-label="Scroll to About">
+    <span>scroll</span>
+    <i class="fa-solid fa-arrow-down"></i>
+  </a>
+</header>
+
+<main>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="section" id="about">
+  <div class="container">
+    <p class="section-eyebrow">// 02. About</p>
+    <h2 class="section-title">Who I Am</h2>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I'm a Computer Science &amp; Information Technology student in the CSIT department at
+          <strong>Shanto-Mariam University of Creative Technology (SMUCT)</strong>, with a
+          hands-on, lab-first approach to learning. My work lives across three layers of the
+          stack: the <strong>network</strong> that moves data, the <strong>security</strong>
+          controls that protect it, and the <strong>physical machines</strong> — robots, sensors,
+          and microcontrollers — that act on the world.
+        </p>
+        <p>
+          Whether I'm configuring a Cisco topology, tracing a CTF challenge through cryptography
+          and steganography, or wiring an ESP32-driven robot, I care about understanding systems
+          deeply enough to secure them, automate them, or rebuild them from scratch. I'm currently
+          deepening my expertise in networking fundamentals (CCNA), ethical hacking, and applied
+          computer vision for robotics.
+        </p>
+      </div>
+
+      <div class="about-stats reveal">
+        <div class="stat-card">
+          <span class="stat-number" data-count="15">0</span><span class="stat-plus">+</span>
+          <p class="stat-label">Projects Completed</p>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-count="20">0</span><span class="stat-plus">+</span>
+          <p class="stat-label">Technologies Learned</p>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-count="6">0</span><span class="stat-plus">+</span>
+          <p class="stat-label">Robotics Projects</p>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+          <p class="stat-label">Networking &amp; Security Labs</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <p class="section-eyebrow">// 03. Skills</p>
+    <h2 class="section-title">Technical Toolkit</h2>
+    <p class="section-sub">A stack built across programming, networks, security, and hardware.</p>
+
+    <div class="skills-grid">
+
+      <div class="skill-category reveal">
+        <h3><i class="fa-solid fa-code"></i> Programming</h3>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>Python</span><span>90%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="90"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>C / C++</span><span>82%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="82"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>JavaScript</span><span>75%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="75"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3><i class="fa-solid fa-globe"></i> Web Development</h3>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>HTML5</span><span>92%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="92"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>CSS3</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>Git &amp; GitHub</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3><i class="fa-solid fa-network-wired"></i> Networking</h3>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>Cisco Networking</span><span>78%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="78"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>CCNA Fundamentals</span><span>75%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="75"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>TCP/IP &amp; Routing</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3><i class="fa-solid fa-shield-halved"></i> Cybersecurity</h3>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>Ethical Hacking</span><span>76%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="76"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>Linux / Kali Linux</span><span>82%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="82"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>CTF &amp; Cryptography</span><span>70%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3><i class="fa-solid fa-robot"></i> Robotics &amp; IoT</h3>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>Arduino</span><span>88%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="88"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>ESP32 / ESP32-S3</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>Embedded Systems</span><span>78%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="78"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3><i class="fa-solid fa-brain"></i> AI &amp; Computer Vision</h3>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>OpenCV</span><span>72%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="72"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>Machine Learning</span><span>65%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="65"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item-head"><span>Computer Vision</span><span>70%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section class="section" id="projects">
+  <div class="container">
+    <p class="section-eyebrow">// 04. Projects</p>
+    <h2 class="section-title">Selected Work</h2>
+    <p class="section-sub">A mix of robotics builds, network &amp; security labs, and applied AI.</p>
+
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="robotics">Robotics</button>
+      <button class="filter-btn" data-filter="iot">IoT</button>
+      <button class="filter-btn" data-filter="networking">Networking</button>
+      <button class="filter-btn" data-filter="cybersecurity">Cybersecurity</button>
+      <button class="filter-btn" data-filter="ai">AI</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+
+      <article class="project-card reveal" data-category="robotics">
+        <div class="project-top">
+          <i class="fa-solid fa-robot project-icon"></i>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener" aria-label="GitHub repository"><i class="fa-brands fa-github"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <h3>ML-Based Robotic Arm</h3>
+        <p>A robotic arm that classifies and sorts objects in real time using a lightweight
+          machine-learning vision pipeline paired with servo-driven actuation.</p>
+        <div class="tech-tags">
+          <span>Python</span><span>OpenCV</span><span>Arduino</span><span>Servo Control</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="robotics iot">
+        <div class="project-top">
+          <i class="fa-solid fa-futbol project-icon"></i>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener" aria-label="GitHub repository"><i class="fa-brands fa-github"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <h3>Robo Soccer Bot</h3>
+        <p>4WD ESP32-based soccer robot with dual BTS7960 motor drivers and FlySky RC control,
+          featuring interrupt-based PWM reading and arcade-style mixing with a failsafe cutout.</p>
+        <div class="tech-tags">
+          <span>ESP32</span><span>BTS7960</span><span>C++</span><span>RC Control</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="iot ai">
+        <div class="project-top">
+          <i class="fa-solid fa-hand-back-fist project-icon"></i>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener" aria-label="GitHub repository"><i class="fa-brands fa-github"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <h3>Hand Gesture Controlled LED System</h3>
+        <p>Real-time hand-tracking system that maps gesture landmarks to LED patterns via a
+          microcontroller, built on a lightweight computer-vision pipeline.</p>
+        <div class="tech-tags">
+          <span>Python</span><span>OpenCV</span><span>Arduino</span><span>MediaPipe</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="networking cybersecurity">
+        <div class="project-top">
+          <i class="fa-solid fa-network-wired project-icon"></i>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener" aria-label="GitHub repository"><i class="fa-brands fa-github"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <h3>Secure Company Network System</h3>
+        <p>A segmented enterprise network design in Cisco Packet Tracer with VLANs, ACLs, and
+          hardened routing to isolate departments and reduce attack surface.</p>
+        <div class="tech-tags">
+          <span>Cisco</span><span>VLAN</span><span>ACL</span><span>Packet Tracer</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="ai">
+        <div class="project-top">
+          <i class="fa-solid fa-eye project-icon"></i>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener" aria-label="GitHub repository"><i class="fa-brands fa-github"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <h3>Driver Drowsiness Detection System</h3>
+        <p>An eye-aspect-ratio based drowsiness detector that monitors driver alertness through a
+          webcam feed and triggers real-time audio alerts.</p>
+        <div class="tech-tags">
+          <span>Python</span><span>OpenCV</span><span>dlib</span><span>ML</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="iot">
+        <div class="project-top">
+          <i class="fa-solid fa-microchip project-icon"></i>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener" aria-label="GitHub repository"><i class="fa-brands fa-github"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <h3>ESP32 Environmental IoT Node</h3>
+        <p>A Wi-Fi connected sensor node streaming temperature, humidity, and air-quality data to
+          a live dashboard with threshold-based alerts.</p>
+        <div class="tech-tags">
+          <span>ESP32</span><span>MQTT</span><span>Sensors</span><span>Dashboard</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="cybersecurity">
+        <div class="project-top">
+          <i class="fa-solid fa-key project-icon"></i>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener" aria-label="GitHub repository"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+        <h3>CTF Write-ups: Crypto &amp; Stego</h3>
+        <p>Documented solutions for CTF challenges spanning cryptography, steganography, and
+          OSINT — including multi-layer image stego and network service exploitation.</p>
+        <div class="tech-tags">
+          <span>Cryptography</span><span>Steganography</span><span>OSINT</span><span>Kali Linux</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-category="web">
+        <div class="project-top">
+          <i class="fa-solid fa-window-maximize project-icon"></i>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener" aria-label="GitHub repository"><i class="fa-brands fa-github"></i></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <h3>Personal Portfolio Website</h3>
+        <p>This site — a hand-built, framework-free portfolio focused on performance, clean
+          structure, and a distinct terminal-inspired visual identity.</p>
+        <div class="tech-tags">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCE / TIMELINE ===================== -->
+<section class="section section-alt" id="experience">
+  <div class="container">
+    <p class="section-eyebrow">// 05. Experience</p>
+    <h2 class="section-title">Learning Journey</h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-tag">Education</span>
+          <h3>Computer Science &amp; IT Program</h3>
+          <p>Shanto-Mariam University of Creative Technology (SMUCT) — CSIT Department.
+            Coursework spanning programming fundamentals, data structures, networking, and
+            systems design.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-tag">Networking</span>
+          <h3>CCNA Training &amp; Cisco Labs</h3>
+          <p>Studied routing, switching, VLANs, and network security fundamentals; built and
+            tested topologies in Cisco Packet Tracer.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-tag">Networking</span>
+          <h3>Networking Projects</h3>
+          <p>Designed segmented networks with ACLs and VLANs to isolate traffic and reduce
+            exposure across simulated company infrastructure.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-tag">Cybersecurity</span>
+          <h3>Cybersecurity &amp; CTF Practice</h3>
+          <p>Active in CTF challenges covering cryptography, steganography, OSINT, and network
+            service exploitation using Kali Linux and custom tooling.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-tag">Robotics &amp; IoT</span>
+          <h3>Robotics &amp; IoT Builds</h3>
+          <p>Built ESP32-based robots and IoT nodes — including a 4WD robo-soccer bot with
+            custom firmware for PWM reading, motor mixing, and failsafes.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-tag">AI &amp; Vision</span>
+          <h3>AI &amp; Computer Vision Projects</h3>
+          <p>Applied OpenCV and lightweight ML models to gesture recognition, object sorting,
+            and driver-alertness detection systems.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CERTIFICATIONS ===================== -->
+<section class="section" id="certifications">
+  <div class="container">
+    <p class="section-eyebrow">// 06. Certifications</p>
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="cert-grid">
+      <div class="cert-card reveal">
+        <i class="fa-solid fa-certificate cert-icon"></i>
+        <h3>CCNA</h3>
+        <p>Cisco Certified Network Associate</p>
+        <span class="cert-status">In progress</span>
+      </div>
+      <div class="cert-card reveal">
+        <i class="fa-solid fa-shield-halved cert-icon"></i>
+        <h3>Cybersecurity Fundamentals</h3>
+        <p>Networking &amp; security certification</p>
+        <span class="cert-status">Add credential</span>
+      </div>
+      <div class="cert-card reveal">
+        <i class="fa-solid fa-code cert-icon"></i>
+        <h3>Programming Certification</h3>
+        <p>Python / C / C++ coursework</p>
+        <span class="cert-status">Add credential</span>
+      </div>
+      <div class="cert-card reveal">
+        <i class="fa-solid fa-network-wired cert-icon"></i>
+        <h3>Networking Certification</h3>
+        <p>Additional Cisco / networking credential</p>
+        <span class="cert-status">Add credential</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GITHUB ACTIVITY ===================== -->
+<section class="section section-alt" id="github">
+  <div class="container">
+    <p class="section-eyebrow">// 07. Activity</p>
+    <h2 class="section-title">GitHub Activity</h2>
+
+    <div class="github-panel reveal">
+      <div class="github-panel-head">
+        <i class="fa-brands fa-github"></i>
+        <div>
+          <h3>@shajid-hasan-shihab</h3>
+          <p>Commits, CTF write-ups, and firmware — pushed regularly.</p>
+        </div>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="btn btn-small btn-outline">
+          View Profile <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </div>
+
+      <div class="github-stats">
+        <div class="gh-stat"><span>150+</span><p>Contributions</p></div>
+        <div class="gh-stat"><span>15+</span><p>Repositories</p></div>
+        <div class="gh-stat"><span>8+</span><p>Languages Used</p></div>
+      </div>
+
+      <div class="contribution-graph" id="contribGraph" aria-label="Contribution graph placeholder"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="section" id="contact">
+  <div class="container">
+    <p class="section-eyebrow">// 08. Contact</p>
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-sub">Have a project, opportunity, or CTF write-up to swap? Reach out.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <div><span>Email</span><p>shajid.hasan.shihab@example.com</p></div>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <div><span>Phone</span><p>+880 1XX-XXXXXXX</p></div>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <div><span>Location</span><p>Dhaka, Bangladesh</p></div>
+        </div>
+        <div class="contact-item">
+          <i class="fa-brands fa-github"></i>
+          <div><span>GitHub</span><p>github.com/shajid-hasan-shihab</p></div>
+        </div>
+        <div class="contact-item">
+          <i class="fa-brands fa-linkedin"></i>
+          <div><span>LinkedIn</span><p>linkedin.com/in/shajid-hasan-shihab</p></div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name">
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com">
+            <span class="form-error" id="emailError"></span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?">
+          <span class="form-error" id="subjectError"></span>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about it..."></textarea>
+          <span class="form-error" id="messageError"></span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <span id="submitText">Send Message</span> <i class="fa-regular fa-paper-plane"></i>
+        </button>
+        <p class="form-success" id="formSuccess">Message sent — thanks for reaching out. I'll reply soon.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="#home" class="nav-logo"><span class="logo-bracket">&lt;</span>Shihab<span class="logo-bracket">/&gt;</span></a>
+      <p>CS &amp; IT Student · Networking &amp; Cybersecurity · Robotics &amp; IoT</p>
+    </div>
+
+    <div class="footer-socials">
+      <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+    </div>
+
+    <p class="footer-copy">© 2026 Shajid Hasan Shihab. All Rights Reserved.</p>
+  </div>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
